@@ -1,0 +1,127 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fffcf5;
+  --foreground: #14213d;
+  --paper: #fff7e8;
+  --moon-gold: #f6c453;
+  --toasted-amber: #d98e35;
+  --midnight: #14213d;
+  --soft-blue: #dce7f2;
+  --cocoa: #6b4f3a;
+  --moss: #87986a;
+  --rose: #e8a5a5;
+  --ink: #1e1b18;
+  --font-body-stack:
+    "Avenir Next", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-display-stack:
+    "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-paper: var(--paper);
+  --color-moon: var(--moon-gold);
+  --color-amber: var(--toasted-amber);
+  --color-midnight: var(--midnight);
+  --color-softblue: var(--soft-blue);
+  --color-cocoa: var(--cocoa);
+  --color-moss: var(--moss);
+  --color-rose: var(--rose);
+  --color-ink: var(--ink);
+  --font-sans: var(--font-body-stack);
+  --font-story: var(--font-display-stack);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 18% 10%, rgb(246 196 83 / 0.18), transparent 28%),
+    radial-gradient(circle at 82% 8%, rgb(220 231 242 / 0.7), transparent 30%),
+    radial-gradient(circle at 50% 120%, rgb(135 152 106 / 0.14), transparent 26%),
+    var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body-stack);
+  text-rendering: optimizeLegibility;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.06;
+  background-image:
+    linear-gradient(rgb(30 27 24 / 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(30 27 24 / 0.06) 1px, transparent 1px);
+  background-size: 36px 36px;
+  mix-blend-mode: multiply;
+}
+
+::selection {
+  background: rgb(246 196 83 / 0.35);
+  color: var(--midnight);
+}
+
+a,
+button,
+input,
+select,
+textarea {
+  transition:
+    color 180ms ease,
+    background-color 180ms ease,
+    border-color 180ms ease,
+    transform 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.story-shell {
+  position: relative;
+  z-index: 1;
+}
+
+.story-card {
+  border: 1px solid rgb(30 27 24 / 0.1);
+  background: rgb(255 255 255 / 0.58);
+  backdrop-filter: blur(16px);
+  box-shadow: 0 20px 60px rgb(20 33 61 / 0.08);
+}
+
+.paper-panel {
+  background:
+    radial-gradient(circle at 20% 20%, rgb(246 196 83 / 0.14), transparent 26%),
+    linear-gradient(180deg, rgb(255 255 255 / 0.96), rgb(255 247 232 / 0.96));
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.wind-line {
+  position: absolute;
+  border-top: 2px solid rgb(20 33 61 / 0.18);
+  border-radius: 999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
