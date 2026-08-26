@@ -14,7 +14,9 @@ export type AssetAvailability = {
 
 export function getAssetAvailability(): AssetAvailability {
   return {
-    heroIllustration: publicAssetExists("assets/bear-umbrella-placeholder.png"),
+    heroIllustration: publicAssetExists(
+      "assets/creative/bear-teaser/hero-illustration.png",
+    ),
     storybookPage: publicAssetExists("assets/storybook-page-placeholder.png"),
     animationStill: publicAssetExists("assets/animation-still-placeholder.png"),
     demoVideo: publicAssetExists("assets/demo-placeholder.mp4"),

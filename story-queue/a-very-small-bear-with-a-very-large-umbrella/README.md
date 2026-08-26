@@ -1,10 +1,13 @@
-# Queued Story
+# Flagship Story Development
 
 ## Title
 A Very Small Bear with a Very Large Umbrella
 
 ## Status
-Queued for future MoonToast original-story development if the public-domain pipeline proves out.
+Active flagship teaser development. A 40-second visual animatic, character bible,
+style bible, timed storyboard, and voice/music test plan are now included in the
+project. Public-domain adaptations remain a parallel MoonToast pathway rather
+than a prerequisite for developing this original StoryBloom Studios title.
 
 ## Core premise
 A tiny bear with an enormous umbrella is swept away by a storm, meets a new bird friend, and discovers a new curiosity about the world: where does the wind go?
@@ -28,9 +31,18 @@ A gentle adventure about courage, curiosity, and coming home with a larger heart
 - Cozy humor
 - No glossy 3D treatment
 
-## Future build notes
-- Character bible for Bear and Pip
-- Style bible for umbrella, wind motifs, and home interiors
-- Storyboard pass for storm lift, sky drift, and return-home beats
-- Voice and music exploration
-- Test short or teaser sequence
+## Creative package
+- [Character bible](./CHARACTER_BIBLE.md)
+- [Visual and style bible](./STYLE_BIBLE.md)
+- [Timed teaser storyboard](./TEASER_STORYBOARD.md)
+- [Voice, music, and sound tests](./VOICE_MUSIC_TESTS.md)
+- Character development board: `public/assets/creative/bear-teaser/character-development.png`
+- Storyboard master: `public/assets/creative/bear-teaser/storyboard-master.png`
+- Hero illustration: `public/assets/creative/bear-teaser/hero-illustration.png`
+
+## Next production pass
+- Record three contrasting Bear reads and two Pip reads using the audition sides.
+- Cut the preferred voices against the 40-second animatic.
+- Add a minimal temp score and foley pass following the cue sheet.
+- Replace held storyboard frames with controlled character-motion shots, starting
+  with the paw grip, umbrella launch, and Pip landing.

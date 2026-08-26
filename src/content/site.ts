@@ -8,11 +8,11 @@ export const site = {
     "MoonToast reimagines public-domain children's stories as cinematic animated shorts - preserving the spirit of the original books while adding motion, voice, music, and a quietly magical film language.",
   heroMicrocopy:
     "A StoryBloom Studios experiment in AI-powered children's animation built around public-domain story worlds.",
-  storyTitle: "MoonToast demo short",
+  storyTitle: "A Very Small Bear with a Very Large Umbrella",
   demoSummary:
-    "The MoonToast demo shows how a classic children's story can move from illustrated page to animated short without losing its warmth, painterly texture, or storybook soul.",
+    "A 40-second creative animatic for StoryBloom Studios' first original short: a tiny bear, an enormous umbrella, and the question waiting inside every gust of wind.",
   videoNote:
-    "Each MoonToast demo begins with the original public-domain text, then moves through character styling, adaptation, storyboarding, voice, sound, and final scene assembly.",
+    "This timing pass locks the teaser's emotional spine and visual language. Character animation, final narration, music, and sound design are the next production layer.",
   storySummary:
     "MoonToast is now focused on popular children's stories whose original texts are in the public domain in the United States. That lets the studio adapt beloved classics with care while staying rooted in source material that can be legally and creatively reimagined.",
   storyQuote: '"The best adaptations feel like the book woke up."',
