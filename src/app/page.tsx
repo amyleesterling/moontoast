@@ -1,5 +1,6 @@
 import { BeforeAfter } from "@/components/BeforeAfter";
 import { DemoFeature } from "@/components/DemoFeature";
+import { CreativeDevelopment } from "@/components/CreativeDevelopment";
 import { EmailSignup } from "@/components/EmailSignup";
 import { FloatingMotifs } from "@/components/FloatingMotifs";
 import { Footer } from "@/components/Footer";
@@ -22,6 +23,7 @@ export default function Home() {
       <main className="relative overflow-hidden pb-10">
         <Hero heroIllustration={assets.heroIllustration} />
         <DemoFeature demoVideo={assets.demoVideo} />
+        <CreativeDevelopment />
         <StorySection />
         <VoteSection />
         <BeforeAfter

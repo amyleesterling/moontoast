@@ -2,13 +2,13 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "MoonToast | Public-domain children's stories, animated",
+  title: "A Very Small Bear | StoryBloom Studios",
   description:
-    "MoonToast by StoryBloom Studios turns beloved public-domain children's stories into cinematic animated shorts and lets visitors vote on the next adaptation.",
+    "Meet a very small bear, a very large umbrella, and StoryBloom Studios' first original animated-short demo.",
   openGraph: {
-    title: "MoonToast | Public-domain children's stories, animated",
+    title: "A Very Small Bear with a Very Large Umbrella",
     description:
-      "From public-domain page to cinematic short. Vote on the next MoonToast adaptation.",
+      "A tiny bear, an enormous umbrella, and the question waiting inside every gust of wind.",
     type: "website",
   },
 };

@@ -61,8 +61,8 @@ export function Hero({ heroIllustration }: HeroProps) {
               {heroIllustration ? (
                 <div className="relative h-full min-h-[388px] overflow-hidden rounded-[1.4rem]">
                   <Image
-                    src="/assets/bear-umbrella-placeholder.png"
-                    alt="MoonToast hero illustration"
+                    src="/assets/creative/bear-teaser/hero-illustration.png"
+                    alt="A very small bear and a tiny bird sail through a luminous sky beneath an enormous mustard-yellow umbrella."
                     fill
                     className="object-cover"
                     sizes="(min-width: 1024px) 42vw, 90vw"

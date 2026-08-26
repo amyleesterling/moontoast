@@ -1,36 +1,59 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# MoonToast by StoryBloom Studios
 
-## Getting Started
+MoonToast is StoryBloom Studios' working lab for cinematic children's animation
+that preserves the warmth, texture, and soul of illustrated books.
 
-First, run the development server:
+The current flagship demo is **A Very Small Bear with a Very Large Umbrella**:
+a gentle original story about courage, curiosity, and coming home with a larger
+heart. A public-domain adaptation pipeline and community story vote remain a
+parallel pathway for future MoonToast shorts.
+
+## Current demo
+
+The site now includes a playable 40-second visual animatic built from eight
+timed story beats:
+
+1. Bear leaves his familiar path.
+2. The wind catches the umbrella.
+3. Bear is lifted into the sky.
+4. The world becomes enormous.
+5. Pip lands on the umbrella.
+6. Fear makes room for trust.
+7. Bear asks, “Where does the wind go?”
+8. Bear and Pip sail homeward.
+
+## Creative source of truth
+
+The production package lives in
+[`story-queue/a-very-small-bear-with-a-very-large-umbrella`](./story-queue/a-very-small-bear-with-a-very-large-umbrella):
+
+- `CHARACTER_BIBLE.md` — Bear and Pip design, performance, and invariants
+- `STYLE_BIBLE.md` — medium, palette, umbrella, wind, home, camera, and motion
+- `TEASER_STORYBOARD.md` — the timed 40-second cut and motion priorities
+- `VOICE_MUSIC_TESTS.md` — audition sides, score sketches, motifs, and foley
+
+Visual-development assets live in
+[`public/assets/creative/bear-teaser`](./public/assets/creative/bear-teaser).
+
+## Development
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Then open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Validation:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run lint
+npm run build
+```
 
-## Learn More
+## Next production pass
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Record the voice audition sides, cut the preferred reads against the animatic,
+add the `Paper & air` temp score and foley pass, then replace the three highest-
+leverage held frames with controlled motion: paw grip, umbrella launch, and Pip's
+landing.
